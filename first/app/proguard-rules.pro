@@ -1,0 +1,4 @@
+-keepattributes *Annotation*
+-keepattributes Signature
+-keep class com.fitcore.companion.data.model.** { *; }
+-dontwarn kotlinx.serialization.**
